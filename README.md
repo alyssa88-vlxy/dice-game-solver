@@ -5,6 +5,8 @@ finds the optimal strategy for a dice game using backward induction, and checks 
 # the game 
 you roll a fair six sided dice and can either keep the number as your pay out or reroll. you'll get a fixed number of rolls and on the last roll you must keep your pay out. 
 
+the game also shows what would happen if a strategy of always keeping the first roll was employed.
+
 # the maths 
 the key idea is to work backwards from the last roll. let E(n) be the expected pay out, with n rolls left, playing optimally. 
 
@@ -30,6 +32,8 @@ the average pay out is 4.67379
 the average pay out when only keeping the first roll is 3.50019. 
 
 the results are correct to 2 decimal places and supports the backward induction process. 
+
+![Strategy comparison](strat_comparison.png)
 
 
 
