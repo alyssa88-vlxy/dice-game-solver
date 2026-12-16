@@ -10,15 +10,26 @@ the key idea is to work backwards from the last roll. let E(n) be the expected p
 
 E(1) = 3.5 (there is no choice so it is the average of rolling a fair die)
 
-E(2) = 4.25, it is worth keeping the score if it is above 3, and it worth rerolling if the score is below 3. The worth of rerolling is the average score of the worth (3.5 + 3.5 + 3.5 + 4 + 5 + 6) / 6 =  4.25
+E(2) = 4.25, it is worth keeping the score if it is above 4, and it worth rerolling if the score is below 5. The worth of rerolling is the average score of the worth (3.5 + 3.5 + 3.5 + 4 + 5 + 6) / 6 =  4.25
 
 E(n) the average over x = 1, ..., 6 of max(x, E(n-1)) because after each roll you take the better of keeping x or rerolling 
 
 # how to run 
-python dice-solver.py 
+python dice_solver.py 
+
+
+you will be asked for the number of games and rolls. 
 
 # the results 
-an example is shown as:
-strategy_comparison.png
+a test was run with the number of games as 100,000 and the number of rolls per game being 3. 
+
+the expected pay out is calculated to be 4.6666667. 
+
+the average pay out is 4.67379 
+
+the average pay out when only keeping the first roll is 3.50019. 
+
+the results are correct to 2 decimal places and supports the backward induction process. 
+
 
 
