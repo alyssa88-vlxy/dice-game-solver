@@ -19,6 +19,6 @@ python dice-solver.py
 
 # the results 
 an example is shown as:
-(strategy_comparison.png)
+strategy_comparison.png
 
 
