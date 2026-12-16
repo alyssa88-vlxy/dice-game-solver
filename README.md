@@ -16,3 +16,10 @@ E(n) the average over x = 1, ..., 6 of max(x, E(n-1)) because after each roll yo
 
 # how to run 
 python dice-solver.py 
+
+# the results 
+an example is shown as:
+number of games = 10
+number of rolls per game = 3
+
+
