@@ -19,7 +19,6 @@ python dice-solver.py
 
 # the results 
 an example is shown as:
-number of games = 10
-number of rolls per game = 3
+(strategy_comparison.png)
 
 
